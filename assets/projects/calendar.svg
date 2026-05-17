@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Typeface Calendar cover">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe9d8"/>
+      <stop offset="1" stop-color="#e2dac0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#cbg)"/>
+
+  <!-- header -->
+  <g font-family="ui-monospace, 'Geist Mono', monospace" font-size="11" fill="#18160f" opacity="0.75" letter-spacing="2">
+    <text x="40" y="48">TYPEFACE·CALENDAR / MMXXIV</text>
+    <text x="760" y="48" text-anchor="end">12 MONTHS · 12 TYPEFACES</text>
+  </g>
+
+  <!-- title block -->
+  <g font-family="Georgia, 'Fraunces', serif" fill="#18160f">
+    <text x="40" y="160" font-size="86" font-style="italic" letter-spacing="-2">Typeface</text>
+    <text x="40" y="240" font-size="86" letter-spacing="-2">Calendar.</text>
+  </g>
+
+  <!-- months grid -->
+  <g transform="translate(40 300)" font-family="Georgia, 'Fraunces', serif" fill="#18160f">
+    <!-- row 1 -->
+    <g>
+      <rect x="0" y="0" width="170" height="160" fill="#f8f3e4" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2">01·JAN</text>
+      <text x="85" y="115" font-size="92" text-anchor="middle" font-style="italic">Mi</text>
+    </g>
+    <g transform="translate(180 0)">
+      <rect width="170" height="160" fill="#f8f3e4" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2">02·FEB</text>
+      <text x="85" y="118" font-size="96" text-anchor="middle" font-weight="700" letter-spacing="-2">NA</text>
+    </g>
+    <g transform="translate(360 0)">
+      <rect width="170" height="160" fill="#cc3a2c" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2" fill="#f1ede2">03·MAR</text>
+      <text x="85" y="118" font-size="96" text-anchor="middle" fill="#f1ede2" font-weight="500">Un</text>
+    </g>
+    <g transform="translate(540 0)">
+      <rect width="180" height="160" fill="#f8f3e4" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2">04·APR</text>
+      <text x="90" y="120" font-size="92" text-anchor="middle">산돌</text>
+    </g>
+
+    <!-- row 2 -->
+    <g transform="translate(0 170)">
+      <rect width="170" height="160" fill="#f8f3e4" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2">05·MAY</text>
+      <text x="85" y="115" font-size="92" text-anchor="middle" font-style="italic">Ti</text>
+    </g>
+    <g transform="translate(180 170)">
+      <rect width="170" height="160" fill="#1c4a3f" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2" fill="#f1ede2">06·JUN</text>
+      <text x="85" y="118" font-size="96" text-anchor="middle" fill="#f1ede2" font-weight="700">Ch</text>
+    </g>
+    <g transform="translate(360 170)">
+      <rect width="170" height="160" fill="#f8f3e4" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2">07·JUL</text>
+      <text x="85" y="118" font-size="84" font-family="ui-monospace, monospace" text-anchor="middle">OC</text>
+    </g>
+    <g transform="translate(540 170)">
+      <rect width="180" height="160" fill="#f8f3e4" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2">08·AUG</text>
+      <text x="90" y="118" font-size="84" text-anchor="middle" font-weight="700">평양</text>
+    </g>
+
+    <!-- row 3 -->
+    <g transform="translate(0 340)">
+      <rect width="170" height="160" fill="#f8f3e4" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2">09·SEP</text>
+      <text x="85" y="120" font-size="96" text-anchor="middle">Bo</text>
+    </g>
+    <g transform="translate(180 340)">
+      <rect width="170" height="160" fill="#f8f3e4" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2">10·OCT</text>
+      <text x="85" y="118" font-size="96" text-anchor="middle" font-weight="700">An</text>
+    </g>
+    <g transform="translate(360 340)">
+      <rect width="170" height="160" fill="#c89a2c" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2" fill="#18160f">11·NOV</text>
+      <text x="85" y="118" font-size="92" text-anchor="middle">명조</text>
+    </g>
+    <g transform="translate(540 340)">
+      <rect width="180" height="160" fill="#18160f" stroke="#18160f" stroke-width="0.6"/>
+      <text x="14" y="32" font-size="11" font-family="ui-monospace, monospace" letter-spacing="2" fill="#f1ede2">12·DEC</text>
+      <text x="90" y="124" font-size="100" text-anchor="middle" fill="#f1ede2" font-weight="800">Co</text>
+    </g>
+  </g>
+
+  <!-- footer -->
+  <g font-family="ui-monospace, 'Geist Mono', monospace" font-size="11" fill="#18160f" opacity="0.7" letter-spacing="2">
+    <text x="40" y="940">A3 · WALL CALENDAR · 2-COLOUR OFFSET</text>
+    <text x="760" y="940" text-anchor="end">MUNKEN PURE 120 GSM</text>
+  </g>
+</svg>
